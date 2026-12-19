@@ -1,0 +1,28 @@
+C:\Users\abdul\Downloads\7th semester\Reinforcement Learning\Lectures\project\.venv\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment Hopper-v4 is out of date. You should consider upgrading to version `v5`.[0m
+  logger.deprecation(
+[Hopper-v4 seed 0] step    40960 | train return    253.1 | eval return    266.5 | value loss 0.0011 | kl 0.0099 | 542 steps/s
+[Hopper-v4 seed 0] step    81920 | train return    405.3 | eval return    816.0 | value loss 0.0087 | kl 0.0093 | 476 steps/s
+[Hopper-v4 seed 0] step   122880 | train return    748.7 | eval return    768.1 | value loss 0.0017 | kl 0.0113 | 503 steps/s
+[Hopper-v4 seed 0] step   163840 | train return    824.5 | eval return    921.4 | value loss 0.0020 | kl 0.0085 | 541 steps/s
+[Hopper-v4 seed 0] step   204800 | train return    901.4 | eval return    936.0 | value loss 0.0005 | kl 0.0112 | 555 steps/s
+[Hopper-v4 seed 0] step   245760 | train return    881.1 | eval return    950.2 | value loss 0.0003 | kl 0.0117 | 557 steps/s
+[Hopper-v4 seed 0] step   286720 | train return    910.4 | eval return    962.3 | value loss 0.0003 | kl 0.0114 | 564 steps/s
+[Hopper-v4 seed 0] step   327680 | train return    912.9 | eval return    953.6 | value loss 0.0004 | kl 0.0111 | 570 steps/s
+[Hopper-v4 seed 0] step   368640 | train return    954.3 | eval return   1007.1 | value loss 0.0003 | kl 0.0115 | 579 steps/s
+[Hopper-v4 seed 0] step   409600 | train return    977.5 | eval return   1072.5 | value loss 0.0007 | kl 0.0104 | 587 steps/s
+[Hopper-v4 seed 0] step   450560 | train return    988.9 | eval return   1005.5 | value loss 0.0003 | kl 0.0118 | 594 steps/s
+[Hopper-v4 seed 0] step   491520 | train return    966.3 | eval return   1050.5 | value loss 0.0004 | kl 0.0101 | 600 steps/s
+[Hopper-v4 seed 0] step   532480 | train return    930.6 | eval return    965.0 | value loss 0.0003 | kl 0.0103 | 606 steps/s
+[Hopper-v4 seed 0] step   573440 | train return    948.5 | eval return    983.6 | value loss 0.0005 | kl 0.0107 | 611 steps/s
+[Hopper-v4 seed 0] step   614400 | train return    896.8 | eval return   1031.2 | value loss 0.0002 | kl 0.0093 | 615 steps/s
+[Hopper-v4 seed 0] step   655360 | train return    946.8 | eval return   1031.9 | value loss 0.0003 | kl 0.0087 | 619 steps/s
+[Hopper-v4 seed 0] step   696320 | train return    990.0 | eval return   1047.9 | value loss 0.0004 | kl 0.0097 | 623 steps/s
+[Hopper-v4 seed 0] step   737280 | train return    993.8 | eval return   1011.2 | value loss 0.0008 | kl 0.0084 | 626 steps/s
+[Hopper-v4 seed 0] step   778240 | train return   1068.3 | eval return   1416.0 | value loss 0.0003 | kl 0.0078 | 629 steps/s
+[Hopper-v4 seed 0] step   819200 | train return   1090.7 | eval return   1042.0 | value loss 0.0006 | kl 0.0059 | 631 steps/s
+[Hopper-v4 seed 0] step   860160 | train return   1105.2 | eval return   1866.6 | value loss 0.0006 | kl 0.0065 | 634 steps/s
+[Hopper-v4 seed 0] step   901120 | train return   1191.7 | eval return   1275.6 | value loss 0.0007 | kl 0.0060 | 636 steps/s
+[Hopper-v4 seed 0] step   942080 | train return   1257.7 | eval return   1304.5 | value loss 0.0006 | kl 0.0045 | 637 steps/s
+[Hopper-v4 seed 0] step   983040 | train return   1402.8 | eval return   1667.8 | value loss 0.0004 | kl 0.0027 | 638 steps/s
+[Hopper-v4 seed 0] step   999424 | train return   1389.9 | eval return   1248.3 | value loss 0.0005 | kl 0.0000 | 638 steps/s
+[Hopper-v4 seed 0] finished in 26.1 min | final eval return 1282.3 +/- 393.2

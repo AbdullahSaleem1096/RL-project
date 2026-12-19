@@ -1,0 +1,28 @@
+C:\Users\abdul\Downloads\7th semester\Reinforcement Learning\Lectures\project\.venv\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment Walker2d-v4 is out of date. You should consider upgrading to version `v5`.[0m
+  logger.deprecation(
+[Walker2d-v4 seed 0] step    40960 | train return    259.0 | eval return    266.9 | value loss 0.0117 | kl 0.0105 | 502 steps/s
+[Walker2d-v4 seed 0] step    81920 | train return    298.4 | eval return    337.9 | value loss 0.0034 | kl 0.0101 | 532 steps/s
+[Walker2d-v4 seed 0] step   122880 | train return    338.9 | eval return    389.1 | value loss 0.0052 | kl 0.0118 | 530 steps/s
+[Walker2d-v4 seed 0] step   163840 | train return    441.1 | eval return    764.2 | value loss 0.0113 | kl 0.0111 | 537 steps/s
+[Walker2d-v4 seed 0] step   204800 | train return    636.7 | eval return    920.9 | value loss 0.0158 | kl 0.0128 | 561 steps/s
+[Walker2d-v4 seed 0] step   245760 | train return    874.6 | eval return   1290.3 | value loss 0.0085 | kl 0.0156 | 575 steps/s
+[Walker2d-v4 seed 0] step   286720 | train return   1041.8 | eval return   2768.4 | value loss 0.0076 | kl 0.0155 | 588 steps/s
+[Walker2d-v4 seed 0] step   327680 | train return   1427.6 | eval return   3788.0 | value loss 0.0047 | kl 0.0142 | 596 steps/s
+[Walker2d-v4 seed 0] step   368640 | train return   2150.2 | eval return   4000.2 | value loss 0.0024 | kl 0.0138 | 601 steps/s
+[Walker2d-v4 seed 0] step   409600 | train return   2592.8 | eval return   4293.1 | value loss 0.0010 | kl 0.0142 | 606 steps/s
+[Walker2d-v4 seed 0] step   450560 | train return   2556.4 | eval return   3553.1 | value loss 0.0022 | kl 0.0125 | 607 steps/s
+[Walker2d-v4 seed 0] step   491520 | train return   2774.8 | eval return   4551.3 | value loss 0.0015 | kl 0.0132 | 604 steps/s
+[Walker2d-v4 seed 0] step   532480 | train return   2697.7 | eval return   4888.6 | value loss 0.0010 | kl 0.0140 | 601 steps/s
+[Walker2d-v4 seed 0] step   573440 | train return   2952.5 | eval return   4643.9 | value loss 0.0009 | kl 0.0134 | 605 steps/s
+[Walker2d-v4 seed 0] step   614400 | train return   3127.7 | eval return   4403.2 | value loss 0.0019 | kl 0.0127 | 608 steps/s
+[Walker2d-v4 seed 0] step   655360 | train return   3139.0 | eval return   5105.5 | value loss 0.0015 | kl 0.0125 | 611 steps/s
+[Walker2d-v4 seed 0] step   696320 | train return   3515.5 | eval return   4580.3 | value loss 0.0022 | kl 0.0097 | 612 steps/s
+[Walker2d-v4 seed 0] step   737280 | train return   3309.7 | eval return   4344.8 | value loss 0.0016 | kl 0.0121 | 614 steps/s
+[Walker2d-v4 seed 0] step   778240 | train return   3152.5 | eval return   4861.8 | value loss 0.0023 | kl 0.0113 | 615 steps/s
+[Walker2d-v4 seed 0] step   819200 | train return   3483.9 | eval return   4775.8 | value loss 0.0018 | kl 0.0105 | 617 steps/s
+[Walker2d-v4 seed 0] step   860160 | train return   3713.0 | eval return   5096.9 | value loss 0.0031 | kl 0.0085 | 615 steps/s
+[Walker2d-v4 seed 0] step   901120 | train return   3748.0 | eval return   3965.4 | value loss 0.0028 | kl 0.0065 | 611 steps/s
+[Walker2d-v4 seed 0] step   942080 | train return   3629.5 | eval return   4714.5 | value loss 0.0035 | kl 0.0052 | 615 steps/s
+[Walker2d-v4 seed 0] step   983040 | train return   3545.5 | eval return   4899.9 | value loss 0.0021 | kl 0.0019 | 607 steps/s
+[Walker2d-v4 seed 0] step   999424 | train return   3433.0 | eval return   3752.0 | value loss 0.0028 | kl 0.0000 | 606 steps/s
+[Walker2d-v4 seed 0] finished in 27.6 min | final eval return 4437.7 +/- 1282.2

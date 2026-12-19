@@ -1,0 +1,64 @@
+C:\Users\abdul\Downloads\7th semester\Reinforcement Learning\Lectures\project\.venv\Lib\site-packages\gymnasium\envs\registration.py:511: DeprecationWarning: [33mWARN: The environment HalfCheetah-v4 is out of date. You should consider upgrading to version `v5`.[0m
+  logger.deprecation(
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+WARNING: compiler attribute 'settotalmass' is deprecated and will be removed in a future release: scale the masses and densities in the model, or call mj_setTotalmass and mj_setConst on the compiled model
+
+[HalfCheetah-v4 seed 2] step    40960 | train return   -286.6 | eval return     21.1 | value loss 0.0483 | kl 0.0109 | 923 steps/s
+[HalfCheetah-v4 seed 2] step    81920 | train return   -193.7 | eval return    -65.3 | value loss 0.0578 | kl 0.0125 | 722 steps/s
+[HalfCheetah-v4 seed 2] step   122880 | train return     19.0 | eval return   -150.2 | value loss 0.0179 | kl 0.0131 | 707 steps/s
+[HalfCheetah-v4 seed 2] step   163840 | train return    401.9 | eval return    404.3 | value loss 0.0082 | kl 0.0149 | 729 steps/s
+[HalfCheetah-v4 seed 2] step   204800 | train return    769.7 | eval return   1180.5 | value loss 0.0022 | kl 0.0133 | 755 steps/s
+[HalfCheetah-v4 seed 2] step   245760 | train return   1020.7 | eval return   1241.8 | value loss 0.0015 | kl 0.0128 | 777 steps/s
+[HalfCheetah-v4 seed 2] step   286720 | train return   1153.8 | eval return   1455.5 | value loss 0.0010 | kl 0.0157 | 803 steps/s
+[HalfCheetah-v4 seed 2] step   327680 | train return   1234.9 | eval return   1163.8 | value loss 0.0010 | kl 0.0181 | 814 steps/s
+[HalfCheetah-v4 seed 2] step   368640 | train return   1313.8 | eval return   1531.0 | value loss 0.0017 | kl 0.0212 | 826 steps/s
+[HalfCheetah-v4 seed 2] step   409600 | train return   1348.6 | eval return   1374.8 | value loss 0.0056 | kl 0.0218 | 845 steps/s
+[HalfCheetah-v4 seed 2] step   450560 | train return   1313.0 | eval return   1213.7 | value loss 0.0021 | kl 0.0183 | 862 steps/s
+[HalfCheetah-v4 seed 2] step   491520 | train return   1239.3 | eval return   1578.5 | value loss 0.0014 | kl 0.0170 | 868 steps/s
+[HalfCheetah-v4 seed 2] step   532480 | train return   1292.8 | eval return   1437.8 | value loss 0.0015 | kl 0.0193 | 863 steps/s
+[HalfCheetah-v4 seed 2] step   573440 | train return   1334.5 | eval return   1659.5 | value loss 0.0017 | kl 0.0177 | 875 steps/s
+[HalfCheetah-v4 seed 2] step   614400 | train return   1379.8 | eval return   1740.9 | value loss 0.0007 | kl 0.0190 | 884 steps/s
+[HalfCheetah-v4 seed 2] step   655360 | train return   1458.8 | eval return   2208.1 | value loss 0.0010 | kl 0.0163 | 895 steps/s
+[HalfCheetah-v4 seed 2] step   696320 | train return   1669.2 | eval return   2471.6 | value loss 0.0022 | kl 0.0156 | 902 steps/s
+[HalfCheetah-v4 seed 2] step   737280 | train return   1795.7 | eval return   2440.0 | value loss 0.0070 | kl 0.0146 | 915 steps/s
+[HalfCheetah-v4 seed 2] step   778240 | train return   1930.8 | eval return   2321.7 | value loss 0.0121 | kl 0.0143 | 922 steps/s
+[HalfCheetah-v4 seed 2] step   819200 | train return   2079.1 | eval return   2318.7 | value loss 0.0123 | kl 0.0134 | 928 steps/s
+[HalfCheetah-v4 seed 2] step   860160 | train return   2159.6 | eval return   2537.0 | value loss 0.0032 | kl 0.0109 | 937 steps/s
+[HalfCheetah-v4 seed 2] step   901120 | train return   2238.7 | eval return   2593.8 | value loss 0.0114 | kl 0.0097 | 946 steps/s
+[HalfCheetah-v4 seed 2] step   942080 | train return   2399.7 | eval return   2529.0 | value loss 0.0056 | kl 0.0066 | 955 steps/s
+[HalfCheetah-v4 seed 2] step   983040 | train return   2432.5 | eval return   2560.4 | value loss 0.0027 | kl 0.0027 | 962 steps/s
+[HalfCheetah-v4 seed 2] step   999424 | train return   2472.1 | eval return   2648.9 | value loss 0.0013 | kl 0.0001 | 964 steps/s
+[HalfCheetah-v4 seed 2] finished in 17.3 min | final eval return 2722.9 +/- 446.6

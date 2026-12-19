@@ -1,0 +1,13 @@
+# Versions used to produce the results in the report (Python 3.14, Windows 11, CPU only).
+# Install PyTorch first with the CPU wheel index:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
+gymnasium[mujoco]==1.4.0
+mujoco==4.2.0
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+imageio==2.38.2
+# Only needed to rebuild the PDF report from report/report.md
+markdown==3.11.4
+latex2mathml==3.81.1

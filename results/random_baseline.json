@@ -1,0 +1,26 @@
+{
+  "Hopper-v4": {
+    "episodes": 100,
+    "return_mean": 17.54311404243103,
+    "return_std": 14.504951808739051,
+    "return_min": 4.686582331380497,
+    "return_max": 87.555641078439,
+    "length_mean": 21.75
+  },
+  "Walker2d-v4": {
+    "episodes": 100,
+    "return_mean": 2.264491616683104,
+    "return_std": 4.991574143417219,
+    "return_min": -5.488994161042735,
+    "return_max": 20.12260954839644,
+    "length_mean": 21.69
+  },
+  "HalfCheetah-v4": {
+    "episodes": 100,
+    "return_mean": -290.52516345288825,
+    "return_std": 81.90839046895579,
+    "return_min": -506.63305202418456,
+    "return_max": -86.15228160156953,
+    "length_mean": 1000.0
+  }
+}
