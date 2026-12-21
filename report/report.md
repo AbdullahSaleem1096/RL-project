@@ -4,7 +4,7 @@
 
 Reinforcement Learning — Semester Project Report
 
-**Group members:** [Name 1, Roll No.] · [Name 2, Roll No.]
+**Group members:** [ Muhammad Abdullah Saleem, 465574] · [ Muhammad Omar Farooq, 461846] . [ Muhammad Ahsan, 417651]
 
 December 2026
 
